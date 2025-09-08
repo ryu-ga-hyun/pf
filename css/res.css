@@ -1,0 +1,1063 @@
+@charset "utf-8";
+@media screen and (max-width: 1520px) {
+    html {
+        font-size: 14px;
+    }
+
+    .about .vinyl {
+        width: 70rem;
+        height: 70rem;
+    }
+
+    header .toggle #modetoggle,
+    #mobile-modetoggle {
+        border-width: 1px;
+    }
+}
+
+@media screen and (max-width: 1400px) {
+    html {
+        font-size: 12px;
+    }
+
+    .about .info .skills ul li {
+        height: 60px;
+        width: 60px;
+        border-radius: 17.5px;
+    }
+
+    .everyday .myimg .img {
+        width: 10rem;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    html {
+        font-size: 11px;
+    }
+
+    .portfolio video {
+        top: 7vh;
+    }
+
+    .portfolio .sentence {
+        margin-top: 5rem;
+    }
+
+    .everyday .myimg .img {
+        width: 8rem;
+    }
+
+    .about .info .skills ul {
+        row-gap: 1rem;
+        column-gap: 1rem;
+    }
+
+    .about .vinyl {
+        width: 60rem;
+        height: 60rem;
+        top: 23%;
+    }
+}
+
+@media screen and (max-width: 1052px) {
+
+    html {
+        font-size: 10px;
+    }
+
+    .about .info .skills ul li {
+        height: 50px;
+        width: 50px;
+        border-radius: 15px;
+    }
+
+    .portfolio .sentence {
+        margin: 3rem 3rem 0 0;
+    }
+
+    .portfolio h2 {
+        font-size: 6rem;
+    }
+
+    .everyday {
+        height: 100rem;
+    }
+
+    .everyday .myimg {
+        height: 90%;
+    }
+
+    .everyday .text h3 {
+        font-size: 5rem;
+    }
+
+    .everyday .text h3 span::before {
+        width: 24rem;
+    }
+
+    .work .inner .tab-btn {
+        font-size: 1.3rem;
+    }
+
+
+    footer h2 {
+        font-size: 9rem;
+    }
+
+    footer .myinfo {
+        margin-top: 17rem;
+    }
+
+}
+
+
+@media screen and (max-width:935px) {
+    .gh .content .name .myname h2 {
+        font-size: 9.5rem;
+        margin-top: 1rem;
+    }
+
+    .gh .content .me {
+        top: 40%;
+    }
+
+    .gh .content .me h3 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        width: 25rem;
+    }
+
+    .portfolio .sentence h5 {
+        font-size: 2rem;
+    }
+
+    .portfolio h2 {
+        font-size: 4.5rem;
+        margin-left: 1rem;
+    }
+
+    .about .title h5 {
+        font-size: 2rem;
+    }
+
+    .everyday {
+        height: 90rem;
+    }
+
+    .everyday .text h3 {
+        font-size: 4rem;
+    }
+
+    .everyday .text h3 span::before {
+        width: 20rem;
+        height: 2rem;
+    }
+
+    .everyday .myimg .top-img .img {
+        width: 14rem !important;
+    }
+
+    .everyday .myimg .btm-img .img {
+        width: 22rem !important;
+    }
+
+    .everyday .myimg .btm-img .img:nth-child(3) {
+        width: 15rem !important;
+    }
+
+    .work .inner>ul {
+        border-width: 1.5px;
+    }
+
+    .work .content .content-inner .container {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .work .content .content-inner .text {
+        margin: 1rem 2rem 2rem 5rem;
+    }
+
+    .work .content .content-inner .text-inner p {
+        margin-top: 1.5rem;
+    }
+
+    .work .content h4 {
+        display: inline-block;
+        margin-right: 1rem;
+    }
+
+    .work .container h6 {
+        display: inline-block;
+    }
+
+    .content .content-inner .img {
+        margin: 0 auto !important;
+    }
+
+    .cardnews ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .app-design .content-inner .img {
+        width: 30rem;
+        height: 33rem;
+        margin: -6rem auto -1rem auto !important;
+    }
+}
+
+@media screen and (max-width:768px) {
+    header {
+        padding: 1rem 3rem 0 3rem;
+    }
+
+    header>ul {
+        display: none;
+    }
+
+    .mobile-header {
+        display: block;
+    }
+
+    .about .title h2 {
+        font-size: 10rem;
+        padding-top: 6rem;
+    }
+
+    .portfolio video {
+        top: 8vh;
+    }
+
+    .gh .content .me .text {
+        width: 25rem;
+    }
+
+    .about .info .info-title {
+        font-size: 2.8rem;
+    }
+
+    .everyday .text h3:nth-child(1) {
+        margin-left: -17rem;
+    }
+
+    .everyday .text h3:nth-child(2) {
+        margin-right: -19rem;
+    }
+
+    .everyday .myimg .top-img .img {
+        width: 13rem !important;
+    }
+
+    .everyday .myimg .btm-img .img {
+        width: 20rem !important;
+    }
+
+    .web-design .content-inner .img,
+    .clone-coding .content-inner .img,
+    .cafe24 .content-inner .img {
+        width: 41rem;
+    }
+
+    .content .content-inner .img {
+        height: 23.5rem;
+    }
+
+    .work .title h2 {
+        font-size: 11rem;
+    }
+
+    .work .inner>ul {
+        border-width: 1px;
+        padding: 0 1rem;
+    }
+
+    .work .inner .tab-btn {
+        font-size: 1.1rem;
+    }
+
+    .work .inner .tab-btn::after {
+        width: 0.8rem;
+        height: 0.8rem;
+        top: 50%;
+        border-width: 1px;
+    }
+
+    .content .content-inner .img::before {
+        width: 25rem;
+        height: 25rem;
+    }
+
+    .app-design .content-inner .img {
+        width: 22rem;
+    }
+
+    .detail-page .content-inner:nth-child(1) .img {
+        width: 30rem;
+        height: 29rem;
+    }
+
+    .detail-page .content-inner:nth-child(2) .img {
+        width: 49rem;
+        height: 29rem;
+    }
+
+    .identity .content-inner:nth-child(1) .img {
+        width: 33rem;
+        height: 25rem;
+    }
+
+    .identity .content-inner:nth-child(2) .img {
+        width: 17rem;
+        height: 24.6rem;
+    }
+
+    .branding .content-inner:nth-child(1) .img {
+        width: 33rem;
+        height: 24rem;
+    }
+
+    footer {
+        height: 47rem;
+    }
+
+    footer h2 {
+        font-size: 8rem;
+    }
+
+    footer .myinfo {
+        margin-top: 14rem;
+    }
+}
+
+@media screen and (max-width:640px) {
+    .gh .content .name .myname h2 {
+        font-size: 8.5rem;
+    }
+
+    .gh .content .me .text {
+        width: 20rem;
+    }
+
+    .gh .content .me h3 {
+        font-size: 4rem;
+        width: 20rem;
+    }
+
+    .gh .content .me h4 {
+        font-size: 2.5rem;
+    }
+
+    .portfolio h2 {
+        font-size: 3.5rem;
+    }
+
+    .portfolio .sentence h5 {
+        font-size: 1.8rem;
+    }
+
+    .about .info .info-title {
+        font-size: 2.5rem;
+    }
+
+    .about .vinyl {
+        top: 14%;
+        width: 53rem;
+        height: 53rem;
+    }
+
+    .about .title h2 {
+        font-size: 9rem;
+        padding-top: 1rem;
+    }
+
+    .about .title .title-box {
+        margin-top: 4.5rem;
+    }
+
+    .about .title h5 {
+        font-size: 1.8rem;
+    }
+
+    .about .info .skills ul li {
+        height: 45px;
+        width: 45px;
+        border-radius: 12.5px;
+    }
+
+    .about .slide .slide-inner {
+        gap: 2rem;
+    }
+
+    .about .slide .slide-inner>* {
+        gap: 2rem;
+    }
+
+    .everyday .text h3 span::before {
+        width: 17.5rem;
+    }
+
+    .everyday .text h3 {
+        font-size: 3.5rem;
+    }
+
+    .work .title h2 {
+        font-size: 10rem;
+    }
+
+    footer h2 {
+        font-size: 7rem;
+    }
+}
+
+@media screen and (max-width:580px) {
+    section .inner {
+        padding: 0 2rem;
+    }
+
+    header {
+        padding: 1rem 2rem 0 2rem;
+    }
+
+    .gh .content .name .myname h2 {
+        font-size: 7.5rem;
+        margin: 2rem -0.5rem 0 -0.5rem;
+    }
+
+    .gh .content .me h3 {
+        margin-left: -3px;
+    }
+
+    .portfolio h1 {
+        margin-left: -9px;
+    }
+
+    .portfolio .word {
+        margin-top: 0;
+    }
+
+    .gh .content .me .text {
+        height: 4rem;
+    }
+
+    .gh .content .me h4 {
+        margin: 5rem 2rem 0 0;
+    }
+
+    .portfolio .sentence {
+        margin: 2rem 3rem 0 0;
+    }
+
+    .portfolio .sentence h5 br {
+        display: block !important;
+    }
+
+    .about .title .title-box {
+        margin-top: 3.5rem;
+    }
+
+    .about .title h2 {
+        font-size: 8rem;
+        padding-top: 0;
+    }
+
+    .about .title h5 {
+        font-size: 1.7rem;
+    }
+
+    .about .vinyl {
+        width: 47rem;
+        height: 47rem;
+    }
+
+    .about .info .info-title {
+        font-size: 2.3rem;
+    }
+
+    .about .info .info-title>ul {
+        top: 10rem;
+        left: 14%;
+    }
+
+    .everyday {
+        height: 82rem;
+    }
+
+    .everyday .myimg {
+        justify-content: space-evenly;
+    }
+
+    .everyday .myimg .top-img .img {
+        width: 11rem !important;
+    }
+
+    .everyday .myimg .btm-img .img {
+        width: 14rem !important;
+    }
+
+    .everyday .myimg .btm-img .img:nth-child(3) {
+        width: 12rem !important;
+    }
+
+    .everyday .text h3 {
+        font-size: 3rem;
+    }
+
+    .everyday .text h3 span::before {
+        width: 15rem;
+        height: 1.5rem;
+    }
+
+    .work .title h2 {
+        font-size: 8rem;
+    }
+
+    .work .inner>ul {
+        height: 3.5rem;
+    }
+
+    .work .inner>ul.hide {
+        transform: translateY(-80%);
+    }
+
+    .work .inner .tab-btn.active {
+        background-color: #C6FF25;
+        border: 1px solid #0d0d0d;
+    }
+
+    .work .inner .tab-btn.active::after {
+        display: none;
+    }
+
+    .work .inner .tab-btn {
+        padding: 0 1.3rem;
+    }
+
+    .work .inner>ul {
+        padding: 0 0.1rem;
+    }
+
+    .work .content>ul>li>h4 {
+        padding: 6rem 0 3.8rem 0;
+    }
+
+    .detail-page .content-inner:nth-child(1) .img {
+        width: 25.5rem;
+        height: 25rem;
+    }
+
+    .detail-page .content-inner:nth-child(2) .img {
+        width: 40rem;
+        height: 24rem;
+    }
+
+    footer {
+        height: 41rem;
+    }
+
+    footer h2 {
+        font-size: 6rem;
+    }
+
+    footer .myinfo {
+        margin-top: 12rem;
+    }
+}
+
+@media screen and (max-width:520px) {
+    .gh .content .me h3 {
+        width: 16rem;
+    }
+
+    .gh .content .name .myname h2 {
+        font-size: 6.5rem;
+    }
+
+    .gh .content .me .text {
+        width: 16rem;
+        height: 3rem;
+    }
+
+    .gh .content .me h3 {
+        font-size: 3rem;
+    }
+
+    .gh .content .me h4 {
+        font-size: 2rem;
+    }
+
+    .portfolio .word {
+        margin-top: -2rem;
+    }
+
+    .portfolio .sentence {
+        margin: 1rem 3rem 0 0;
+    }
+
+    .portfolio .sentence p {
+        margin-top: 2rem;
+    }
+
+    .about .title h2 {
+        font-size: 7rem;
+    }
+
+    .about .title h5 {
+        font-size: 1.5rem;
+    }
+
+    .about .info .info-title {
+        font-size: 2rem;
+    }
+
+    .about .info .info-title:nth-child(3) ul {
+        margin-top: 1rem;
+    }
+
+    .about .info .info-title>ul {
+        top: 9rem;
+    }
+
+    .about .info .info-inner h6 {
+        font-size: 1.3rem;
+    }
+
+    .about .info .info-inner p {
+        font-size: 1.2rem;
+    }
+
+    .about .info .info-title:nth-child(2n) {
+        padding: 5rem 0 18rem 0;
+    }
+
+    .about .info .info-inner p,
+    .about .info .info-inner span {
+        font-size: 1.1rem;
+    }
+
+    .about .info .skills ul li {
+        height: 40px;
+        width: 40px;
+        border-radius: 10px;
+    }
+
+    .about .slide .slide-inner .first .img {
+        height: 1.5rem;
+        width: 1.5rem;
+    }
+
+    .about .slide .slide-inner .second .img {
+        height: 1.5rem;
+        width: 2.5rem;
+    }
+
+    .everyday {
+        height: 75rem;
+    }
+
+    .everyday .text h3 {
+        font-size: 2.5rem;
+    }
+
+    .everyday .text h3 span::before {
+        width: 12.5rem;
+        height: 1.2rem;
+    }
+
+    .everyday .text h3:nth-child(2) {
+        margin-right: -18.5rem;
+    }
+
+    .everyday .myimg {
+        justify-content: center;
+    }
+
+    .everyday .text h3:nth-child(1) {
+        margin-left: -11rem;
+    }
+
+    .everyday .text h3:nth-child(2) {
+        margin-right: -11.5rem;
+    }
+
+    .everyday .myimg .top-img .img {
+        width: 9rem !important;
+    }
+
+    .everyday .myimg .btm-img .img {
+        width: 13rem !important;
+    }
+
+    .everyday .myimg .btm-img .img:nth-child(3) {
+        width: 10rem !important;
+    }
+
+    .everyday .myimg .btm-img .img:nth-child(2) {
+        margin-top: 14rem;
+    }
+
+    .work .title h2 {
+        font-size: 7.5rem;
+    }
+
+    .work .content h4 {
+        font-size: 2.5rem;
+    }
+
+    .work .content .content-inner .button {
+        margin-top: 2rem;
+    }
+
+    .web-design .content-inner .img,
+    .clone-coding .content-inner .img,
+    .cafe24 .content-inner .img {
+        width: 34rem;
+    }
+
+    .content .content-inner .img {
+        height: 19.5rem;
+    }
+
+
+    .app-design .content-inner .img {
+        width: 19rem;
+        height: 21.5rem;
+    }
+
+    .detail-page .content-inner:nth-child(1) .img {
+        width: 22rem;
+        height: 22rem;
+    }
+
+    .detail-page .content-inner:nth-child(2) .img {
+        width: 40rem;
+        height: 24rem;
+    }
+
+    .identity .content-inner:nth-child(1) .img {
+        width: 29rem;
+        height: 22rem;
+    }
+
+    .identity .content-inner:nth-child(2) .img {
+        width: 14rem;
+        height: 20.6rem;
+    }
+
+    .branding .content-inner:nth-child(1) .img {
+        width: 24rem;
+        height: 19rem;
+    }
+
+    .content .content-inner .img::before {
+        width: 20rem;
+        height: 20rem;
+    }
+
+    footer {
+        height: 38rem;
+    }
+
+    footer h2 {
+        font-size: 5rem;
+    }
+}
+
+@media screen and (max-width:460px) {
+    .gh .content .name .myname h2 {
+        font-size: 5.5rem;
+        margin-top: 2rem;
+    }
+
+    .portfolio h2 {
+        font-size: 3rem;
+    }
+
+    .portfolio .sentence h5 {
+        font-size: 1.5rem;
+    }
+
+    .about .title h2 {
+        font-size: 6rem;
+    }
+
+    .about .title h5 {
+        font-size: 1.35rem;
+    }
+
+    .about .vinyl {
+        width: 40rem;
+        height: 40rem;
+        top: 10%;
+        left: 55%;
+    }
+
+    .work .title h2 {
+        font-size: 6.5rem;
+    }
+
+    .work .content .content-inner .text-inner p {
+        display: none;
+    }
+
+
+    .identity .content-inner:nth-child(1) .img {
+        width: 24rem;
+        height: 18rem;
+    }
+
+    footer {
+        height: 33rem;
+    }
+
+    footer h2 {
+        font-size: 4rem;
+    }
+
+    footer .myinfo {
+        margin-top: 10rem;
+    }
+}
+
+@media screen and (max-width:400px) {
+    .gh .content .name .myname h2 {
+        font-size: 5rem;
+    }
+
+    .portfolio h1 {
+        top: -1rem;
+    }
+
+    .portfolio h2 {
+        font-size: 2.5rem;
+        margin-left: 0;
+    }
+
+    .portfolio h2:nth-child(1) {
+        margin-left: -1rem;
+    }
+
+    .portfolio .word {
+        margin-top: -1rem;
+    }
+
+    .portfolio .sentence p {
+        font-size: 1.2rem;
+    }
+
+    .about .vinyl {
+        width: 35rem;
+        height: 35rem;
+        top: 12%;
+        left: 50%;
+    }
+
+    .about .title h2 {
+        font-size: 5rem;
+    }
+
+    .about .title h5 {
+        font-size: 1.25rem;
+    }
+
+    .about .title .title-box {
+        margin-top: 2.5rem;
+    }
+
+    .about .info .info-inner p {
+        line-height: 2rem;
+    }
+
+    .about .info .info-title:nth-child(2n) {
+        padding: 5rem 0 16rem 0;
+    }
+
+    .about .info .info-title:nth-child(2n+1) {
+        padding: 4rem 0px 9rem 0;
+    }
+
+    .about .info .info-inner h6 {
+        line-height: 3rem;
+    }
+
+    .about .info .info-title:nth-child(3) ul {
+        margin-top: 0;
+    }
+
+    .about .info .skills ul {
+        row-gap: 0.5rem;
+        column-gap: 0.5rem;
+    }
+
+    .everyday {
+        height: 66rem;
+    }
+
+    .work .content .content-inner .title>h4::before {
+        left: -3rem;
+    }
+
+    .work .content .content-inner .text {
+        margin: 1rem 0rem 2rem 4rem;
+    }
+
+    .work .content .content-inner .button button:nth-child(2) {
+        margin: 0 0.5rem;
+    }
+
+    .work .title h2 {
+        font-size: 5.5rem;
+    }
+
+
+    .work .inner .tab-btn {
+        padding: 0;
+    }
+
+    .web-design .content-inner .img,
+    .clone-coding .content-inner .img,
+    .cafe24 .content-inner .img {
+        width: 28rem;
+    }
+    footer .inner {
+        padding: 1rem 2rem;
+    }
+
+}
+
+@media screen and (max-width:350px) {
+    header {
+        padding: 1rem 1rem 0 1rem;
+    }
+
+    .mobile-header .hamburger {
+        width: 2.3rem;
+    }
+
+    section .inner {
+        padding: 0 1rem;
+    }
+
+    .gh .content .name .myname h2 {
+        font-size: 4rem;
+        margin: 2rem 0 0 0;
+    }
+
+    .gh .content .name p {
+        margin-left: 0;
+    }
+
+    .gh .content .me h3 {
+        font-size: 2.5rem;
+        width: 13rem;
+    }
+
+    .gh .content .me h4 {
+        margin: 5rem 1rem 0 0;
+    }
+
+    .portfolio h1 {
+        margin-left: 0;
+    }
+
+    .portfolio h2:nth-child(1) {
+        margin-left: 0rem;
+    }
+
+    .portfolio h2 {
+        margin-left: 1rem;
+    }
+
+    .portfolio .sentence {
+        margin: 1rem 1rem 0 0;
+    }
+
+    .portfolio .word {
+        margin-top: -0.5rem;
+    }
+
+    .portfolio .sentence h5 {
+        font-size: 1.3rem;
+    }
+
+    .portfolio .sentence p {
+        margin-top: 1rem;
+    }
+
+    .about .title {
+        margin-left: 0;
+    }
+
+    .about .title h2 {
+        font-size: 4.5rem;
+    }
+
+    .about .title h5 {
+        font-size: 1.15rem;
+    }
+
+    .everyday .text h3:nth-child(1) {
+        margin-left: -5rem;
+    }
+
+    .everyday .text h3:nth-child(2) {
+        margin-right: -6.5rem;
+    }
+
+    .work .content>ul>li>h4 {
+        padding: 3rem 0 2.5rem 0;
+    }
+
+
+    .web-design .content-inner .img,
+    .clone-coding .content-inner .img,
+    .cafe24 .content-inner .img {
+        width: 29.5rem;
+    }
+
+    .detail-page .content-inner:nth-child(2) .img {
+        width: 32.5rem;
+        height: 20rem;
+    }
+
+    .work .content .content-inner {
+        border-width: 2.5px;
+    }
+
+    .cardnews ul li {
+        border-width: 1.5px;
+    }
+
+    .app-design .content-inner .img {
+        margin: -5rem auto -1rem auto !important;
+    }
+
+    .content .content-inner .img::before {
+        width: 15rem;
+        height: 15rem;
+    }
+
+    footer {
+        height: 27rem;
+    }
+
+    footer h2 {
+        font-size: 3.5rem;
+    }
+
+    footer h2:nth-child(2) {
+        margin-top: 7rem;
+    }
+
+    footer .inner {
+        padding: 1rem 1rem;
+    }
+
+    footer .myinfo {
+        justify-content: center;
+        gap: 2rem;
+        margin-top: 5rem;
+        flex-wrap: wrap;
+    }
+}
